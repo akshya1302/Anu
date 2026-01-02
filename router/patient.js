@@ -2,9 +2,9 @@ const express = require('express');
 const router = express.Router();
 
 let patients = [
-    { p_id: 1, P_name: "anu", age: 59, Ph_No: 435695676819 },
-    { p_id: 2, P_name: "priya", age: 69, Ph_No: 43565876819 },
-    // { p_id: 3, P_name: "ram", age: 79, Ph_No: 43567676819 }
+    { p_id: 1, P_name: "athi", age: 67, Ph_No: 435695676819 },
+    { p_id: 2, P_name: "ram", age: 99, Ph_No: 43565876819 },
+    
 ];
 
 // Get all patients
